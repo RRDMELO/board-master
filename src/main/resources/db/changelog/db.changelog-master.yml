@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/migrations/db.changelog-202408191938.sql
+  - include:
+      file: db/changelog/migrations/db.changelog-202408210954.sql
+  - include:
+      file: db/changelog/migrations/db.changelog-202408211004.sql
+  - include:
+      file: db/changelog/migrations/db.changelog-202408211005.sql
+  - include:
+      file: db/changelog/migrations/db.changelog-202408281807.sql
